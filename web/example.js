@@ -1,0 +1,22 @@
+// An invented creator, so people can look around before typing anything.
+import { clean, cleanProfile, COLLECTIONS } from '../shared/model.js';
+import { addDays } from '../shared/sums.js';
+export function example(t) {
+  const d = (n) => addDays(t, n), raw = {
+    posts: [
+      { title: 'One-pot rajma for hostel kitchens', idea: 'No cooker, no gas, one kettle.', stage: 'ready', platforms: ['instagram', 'shorts'], date: t, time: '18:30', versions: { instagram: { text: 'Hostel rajma. No gas, no cooker, just a kettle.\n\nSoak at night, boil twice, rest it while you’re in class.\n\n#hostelfood #rajma #kettlecooking' }, shorts: { title: 'Rajma in a kettle (hostel recipe)', text: 'No gas and no pressure cooker. Soak overnight, boil twice, rest.' } } },
+      { title: 'Three knives I stopped buying', idea: 'Lay out every knife I own and give away the ones I never touch.', stage: 'edit', platforms: ['youtube', 'instagram'], date: d(2), time: '11:00' },
+      { title: 'What ₹200 of vegetables makes', idea: 'One market bag, four dinners.', stage: 'script', platforms: ['instagram', 'youtube'], date: d(5) },
+      { title: 'My grandmother’s pickle, start to finish', idea: 'Film her hands, not her face. She talks, I only ask.', stage: 'idea', platforms: ['youtube'] },
+      { title: 'Five-minute poha', stage: 'posted', platforms: ['instagram'], date: d(-6), results: { instagram: { state: 'posted', url: 'https://www.instagram.com/', at: 1 } } }],
+    tasks: [{ title: 'Cut the knife video', date: t, time: '10:00', hours: 3, kind: 'edit' }, { title: 'Reply to Kettle & Co', date: t, hours: 0.5, kind: 'deal' }, { title: 'Shoot the ₹200 dinners', date: d(1), hours: 4, kind: 'shoot' }, { title: 'Script: ₹200 dinners', date: d(1), hours: 1.5, kind: 'script' }, { title: 'Cousin’s wedding', date: d(3), hours: 8, kind: 'life' }],
+    deals: [
+      { brand: 'Kettle & Co', contact: 'Ritu', stage: 'new', fee: 35000, due: d(12), payDays: 60, tds: 10, deliverables: ['2 reels', '1 story'], flags: ['They want to use your videos in ads with no end date.', 'Payment comes 60 days after the invoice.'] },
+      { brand: 'Masala Box', contact: 'accounts@masalabox.example', stage: 'delivered', fee: 48000, tds: 10, payDays: 30, invoicedOn: d(-41), invoiceNo: '2026-07', deliverables: [{ text: '1 YouTube video', done: true }] },
+      { brand: 'Green Basket', stage: 'agreed', fee: 22000, tds: 10, payDays: 15, due: d(4), deliverables: ['1 reel', { text: 'Script approval', done: true }] }],
+    money: [{ type: 'in', amount: 27000, what: 'Green Basket, first video', category: 'Brand deal', date: d(-9) }, { type: 'in', amount: 14200, what: 'YouTube payout', category: 'Platform payout', date: d(-33) }, { type: 'in', amount: 40500, what: 'Tiffin app campaign', category: 'Brand deal', date: d(-48) }, { type: 'out', amount: 6400, what: 'Second softbox', category: 'Gear', date: d(-3) }, { type: 'out', amount: 3100, what: 'Vegetables and spices', category: 'Food', date: d(-5) }, { type: 'out', amount: 18500, what: 'Rent, my share', category: 'Other', date: d(-35), business: false }, { type: 'out', amount: 1700, what: 'Editing app', category: 'Software', date: d(-36) }, { type: 'out', amount: 19200, what: 'Rent and food', category: 'Other', date: d(-66), business: false }],
+  };
+  return { ...Object.fromEntries(COLLECTIONS.map((c) => [c, raw[c].map((v, i) => ({ id: `${c}-${i}`, ...clean(c, v) }))])), accounts: [], features: {},
+    stats: { instagram: { followers: 48200, gained: 1130, posts: 214, recent: [{ title: 'Five-minute poha', url: 'https://www.instagram.com/', likes: 3920, comments: 141 }] }, youtube: { followers: 12700, gained: 260, posts: 63, recent: [{ title: 'Hostel kitchen tour', url: 'https://www.youtube.com/', views: 38100, likes: 2210, comments: 188 }] } },
+    profile: cleanProfile({ name: 'Meera Pillai', handle: 'meeracooks', niche: 'cooking in small kitchens on small budgets', bio: 'I cook real dinners in rented kitchens, on what a student or a first job actually pays.', audience: '18 to 30, mostly in Indian cities, cooking for themselves for the first time.', voice: 'dry, warm, never shouts', hoursPerDay: 5, savings: 92000, taxRate: 20, email: 'hello@meeracooks.example', rates: [{ what: 'Instagram reel', price: 18000 }, { what: 'YouTube video', price: 45000 }], links: [{ name: 'Instagram', url: 'https://www.instagram.com/' }, { name: 'YouTube', url: 'https://www.youtube.com/' }], billing: 'Kochi, Kerala', payTo: 'Your bank details go here' }) };
+}
