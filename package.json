@@ -1,5 +1,5 @@
 {
-  "name": "offcam", "version": "0.1.0", "private": true, "type": "module", "license": "MIT",
+  "name": "offcam", "version": "0.1.0", "private": true, "type": "module", "license": "SEE LICENSE IN LICENSE",
   "description": "Everything a creator does off camera: plan, deals, money and posting, sorted by an AI you paste things into.",
   "engines": { "node": ">=22.13" },
   "scripts": { "start": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning server/index.js", "test": "node --disable-warning=ExperimentalWarning --test" }

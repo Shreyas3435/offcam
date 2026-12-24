@@ -1,21 +1,49 @@
-MIT License
+PERMISSION-REQUIRED LICENCE
 
-Copyright (c) 2026 Shreyas S Alva
+Copyright (c) 2026 Shreyas S Alva. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This is not open source software. Where the code is public, it is public so
+that people can read it, not so that they can use it.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. WHAT YOU MAY DO WITHOUT ASKING
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   - Read this repository on GitHub and link to it.
+   - Use the rights that GitHub's Terms of Service give every GitHub user for
+     public repositories, such as viewing and forking on GitHub. A fork stays
+     under this licence and gives you no further right to use the work.
+   - Use, as an ordinary visitor, any website or app that Shreyas S Alva
+     runs and makes available himself.
+
+2. WHAT NEEDS WRITTEN PERMISSION FIRST
+
+   Everything else, whether or not money is involved. This includes to:
+
+   - run, install, copy, change, translate or build on any part of it;
+   - publish, share, host, sell or sublicense it, or include it in another
+     project, product or service;
+   - hand it in or present it as your own work;
+   - use it to train or fine-tune a machine learning model.
+
+3. HOW TO GET PERMISSION
+
+   Write to shreyass3435@gmail.com and say who you are, which part you want to use
+   and what for. You have permission only once Shreyas S Alva has said yes in
+   writing. It covers only the person and the use named in that reply, and it
+   ends if you break its terms.
+
+4. THIRD-PARTY PARTS
+
+   Libraries, fonts, data and other material made by other people stay under
+   their own licences. Nothing here limits the rights those licences give you.
+
+5. EARLIER VERSIONS
+
+   Some earlier versions were marked as MIT licensed. Anyone who received a
+   copy under the MIT licence keeps those rights for that copy. This licence
+   applies to every version from the commit that added it.
+
+6. NO WARRANTY
+
+   The work is provided "as is", without warranty of any kind. As far as the
+   law allows, Shreyas S Alva is not liable for any claim or damage arising
+   from it or from its use.
